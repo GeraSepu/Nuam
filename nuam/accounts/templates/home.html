@@ -1,0 +1,9 @@
+{% extends 'base.html' %}
+{% block content %}
+<h1>Bienvenido a la página principal</h1>
+{% if user.is_authenticated %}
+    <p>Usuario logueado: {{ user.username }}</p>
+{% else %}
+    <p>Por favor, inicia sesión.</p>
+{% endif %}
+{% endblock %}

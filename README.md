@@ -17,22 +17,28 @@ carpeta_del_proyecto/
 
 ## 📦 Instalación
 
-1. Clonar el repositorio:
+1. Crea una carpeta en tu escritorio llamada evaluacion2
+
+2. abre el cmd en esta carpeta y clona el repositorio:
 
 ```bash
 git clone https://github.com/GeraSepu/Nuam.git
 ```
 
-2. cd carpeta_del_proyecto
+3. cd Nuam
 
-3. Crear un entorno virtual. (ej: python -m venv entorno)
+4. Crear un entorno virtual.
+   (ej windows: python -m venv entorno)
+   (ej linux: python3 -m venv entorno)
 
-4. Activar entorno:
+5. Activar entorno:
    -windows: entorno\Scripts\activate
    -mac/linux: source entorno/bin/activate
 
-5. Instalar dependencias: pip install -r requirements.txt
+6. Instalar dependencias: pip install -r requirements.txt
 
-6. Migrar base de datos: python manage.py migrate
+7. cd nuam
 
-7. Ejecutar servidor: python manage.py runserver
+8. Migrar base de datos: python manage.py migrate
+
+9. Ejecutar servidor: python manage.py runserver

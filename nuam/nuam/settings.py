@@ -11,6 +11,7 @@ https://docs.djangoproject.com/en/5.2/ref/settings/
 """
 
 from pathlib import Path
+import dj_database_url
 
 # Build paths inside the project like this: BASE_DIR / 'subdir'.
 BASE_DIR = Path(__file__).resolve().parent.parent
@@ -79,14 +80,11 @@ WSGI_APPLICATION = 'nuam.wsgi.application'
 # https://docs.djangoproject.com/en/5.2/ref/settings/#databases
 
 DATABASES = {
-    'default': {
-        'ENGINE': 'django.db.backends.mysql',
-        'NAME': 'nuam',
-        'USER': 'gera',
-        'PASSWORD': 'Manchester16!',
-        'HOST': 'localhost',   # o la IP/host del servidor de MySQL
-        'PORT': '3306',        # puerto por defecto de MySQL
-    }
+    'default': dj_database_url.parse(
+        'postgresql://neondb_owner:npg_Aw2lFh0CEuxv@ep-floral-cake-acrrftfo-pooler.sa-east-1.aws.neon.tech/neondb?sslmode=require&channel_binding=require',
+        conn_max_age=600,
+        ssl_require=True
+    )
 }
 
 
